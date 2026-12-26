@@ -1,0 +1,9 @@
+@font-face{font-family:manrope;font-weight:200 800;font-style:normal;font-display:swap;src:url(assets/fonts/manrope-cyrillic-ext-wght-normal.woff2) format("woff2");unicode-range:U+20B4;}
+@font-face{font-family:manrope;font-weight:200 800;font-style:normal;font-display:swap;src:url(assets/fonts/manrope-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+400-45F,U+490-491,U+2116;}
+@font-face{font-family:manrope;font-weight:200 800;font-style:normal;font-display:swap;src:url(assets/fonts/manrope-latin-wght-normal.woff2) format("woff2");unicode-range:U+0-3ff,U+2000-20b3,U+2122-FEFF;}
+@font-face{font-family:lora;font-weight:400 700;font-style:italic;font-display:swap;src:url(assets/fonts/lora-cyrillic-ext-wght-italic.woff2) format("woff2");unicode-range:U+20B4;}
+@font-face{font-family:lora;font-weight:400 700;font-style:normal;font-display:swap;src:url(assets/fonts/lora-cyrillic-ext-wght-normal.woff2) format("woff2");unicode-range:U+20B4;}
+@font-face{font-family:lora;font-weight:400 700;font-style:italic;font-display:swap;src:url(assets/fonts/lora-cyrillic-wght-italic.woff2) format("woff2");unicode-range:U+400-45F,U+490-491,U+2116;}
+@font-face{font-family:lora;font-weight:400 700;font-style:normal;font-display:swap;src:url(assets/fonts/lora-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+400-45F,U+490-491,U+2116;}
+@font-face{font-family:lora;font-weight:400 700;font-style:italic;font-display:swap;src:url(assets/fonts/lora-latin-wght-italic.woff2) format("woff2");unicode-range:U+0-3ff,U+2000-20b3,U+2122-FEFF;}
+@font-face{font-family:lora;font-weight:400 700;font-style:normal;font-display:swap;src:url(assets/fonts/lora-latin-wght-normal.woff2) format("woff2");unicode-range:U+0-3ff,U+2000-20b3,U+2122-FEFF;}
